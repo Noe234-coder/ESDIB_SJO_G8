@@ -1,0 +1,21 @@
+[
+  {
+    "email": "maria.pons@ejemplo.es",
+    "nombre": "Maria Pons",
+    "contrasena_hash": "$2b$12$eImiTXuWVxfM37uY4JANjQ.exampleHashDemoUser01",
+    "fiestas_guardadas": [
+      "sant-antoni-sa-pobla",
+      "es-firo-soller",
+      "cant-de-la-sibil-la"
+    ]
+  },
+  {
+    "email": "pau.marti@ejemplo.es",
+    "nombre": null,
+    "contrasena_hash": "$2b$12$8aP3z0mW4tY9xQ2rK5vN1u.exampleHashDemoUser02",
+    "fiestas_guardadas": [
+      "dijous-bo-inca",
+      "sant-sebastia-palma"
+    ]
+  }
+]

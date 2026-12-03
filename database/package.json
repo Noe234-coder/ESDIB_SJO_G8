@@ -1,0 +1,13 @@
+{
+  "name": "sa-festa-database",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Esquemas $jsonSchema, índices y script seed en MongoDB para Sa Festa (ESDIB-SJO G8)",
+  "scripts": {
+    "seed": "node seed.mjs"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}

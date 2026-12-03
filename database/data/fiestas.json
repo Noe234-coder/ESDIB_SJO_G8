@@ -1,0 +1,745 @@
+[
+  {
+    "slug": "cant-de-la-sibil-la",
+    "nombre": "Cant de la Sibil·la",
+    "descripcion": "La nit del 24 de desembre, durant les Matines de Nadal, les parròquies de Mallorca interpreten el Cant de la Sibil·la, un cant d’arrel gregoriana inscrit l’any 2010 a la Llista Representativa del Patrimoni Cultural Immaterial de la Humanitat.\n\nUn nin o una nina canta a cappella, amb orgue entre els versos, acompanyat d’escolans amb ciris. Du una túnica, sovint brodada, i una espasa alçada davant la cara, amb la qual dibuixa una creu a l’aire en acabar. Hi intervenen diverses generacions: cantaires, modistes i celebrants.\n\nCada interpretació depèn de la seva parròquia i l’horari canvia molt d’una església a l’altra. Per això no la representam en un sol punt del mapa: consulta l’horari de l’església on vulguis anar.",
+    "periodo_habitual": "Nit del 24 de desembre",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/cant-de-la-sibilla.jpg",
+    "foto_credito": "Joan Gené · CC BY-SA 4.0",
+    "tipos_slugs": [
+      "musica-ball",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "palma"
+    ],
+    "ubicaciones_codigos": [
+      "palma-seu"
+    ],
+    "ediciones": [
+      {
+        "anio": 2026,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "davallament-pollenca",
+    "nombre": "Davallament de Pollença",
+    "descripcion": "El Divendres Sant, Pollença desclava el Sant Crist dalt del Calvari i el baixa pels 365 escalons que porten al turó. Des d’allà, la imatge recorre els carrers del poble fins a la parròquia de la Mare de Déu dels Àngels.\n\nÉs una celebració de recolliment, considerada d’interès turístic des de 1968. La vigília, des de mitjan anys seixanta, la processó del Dijous Sant incorpora una sèrie de plafons pintats amb escenes de la Passió.",
+    "periodo_habitual": "Divendres Sant (data variable)",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/davallament-pollenca.jpg",
+    "foto_credito": "Kritzolina · CC BY-SA 4.0",
+    "tipos_slugs": [
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "pollenca"
+    ],
+    "ubicaciones_codigos": [
+      "pollenca-calvari",
+      "pollenca-parroquia"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "dia-de-les-illes-balears",
+    "nombre": "Dia de les Illes Balears a Mallorca",
+    "descripcion": "L’1 de març és la festa oficial de les Illes Balears. Commemora l’entrada en vigor de l’Estatut d’Autonomia de 1983, una data que també coincideix amb la reforma de 2007, i és festiu a tot l’arxipèlag.\n\nLa programació canvia cada any i es reparteix per moltes seus. A Sa Festa només hi recollim els actes de Mallorca, cadascun amb el seu lloc: els de les altres illes no hi surten.",
+    "periodo_habitual": "1 de març",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": null,
+    "foto_credito": null,
+    "tipos_slugs": [
+      "festes-populars",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "palma"
+    ],
+    "ubicaciones_codigos": [
+      "palma-sa-feixina",
+      "palma-parc-mar"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "dijous-bo-inca",
+    "nombre": "Dijous Bo",
+    "descripcion": "El Dijous Bo és la gran fira de novembre d’Inca i tanca el cicle de fires de tardor. Segons l’historiador Biel Pieras, el mercat setmanal del dijous i les fires d’octubre i novembre es remunten al segle XIII; el nom de Dijous Bo és molt més recent, amb una primera referència documentada de 1807.\n\nAntigament era el dia en què es tancaven molts de contractes. Amb el temps, la fira ha crescut i avui les activitats comercials, artesanes, gastronòmiques i culturals s’estenen també als dies anteriors.",
+    "periodo_habitual": "Tercer dijous de novembre",
+    "organizacion": "Ajuntament d’Inca",
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/dijous-bo.jpg",
+    "foto_credito": "Nonnobis2013 · CC BY-SA 4.0",
+    "tipos_slugs": [
+      "fires-mercats"
+    ],
+    "municipios_slugs": [
+      "inca"
+    ],
+    "ubicaciones_codigos": [
+      "municipi-inca"
+    ],
+    "ediciones": [
+      {
+        "anio": 2026,
+        "estado": "confirmada",
+        "fecha_inicio": "2026-11-18",
+        "fecha_fin": "2026-11-19",
+        "nota_estado": "Data publicada per l’Ajuntament d’Inca; programa detallat pendent.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "es-firo-soller",
+    "nombre": "Es Firó",
+    "descripcion": "Cada any, el dilluns posterior al segon diumenge de maig, Sóller recorda la resistència de 1561 davant un atac de pirates sarraïns. Bona part del poble hi participa, vestit de pagès o de pagesa, o integrat en les tropes del «rei moro».\n\nLa jornada comença a les tres de l’horabaixa, amb el toc de campanes i l’aplec a la plaça dels Estiradors, on el capità Angelats anima la gent. La primera batalla es fa a la platja de Can Generós, al Port; la segona, a la d’en Repic, i la darrera a la plaça principal de Sóller. Pel camí apareixen les Valentes Dones, dues germanes que defensen casa seva.\n\nAcaba amb tothom cantant La Balanguera i una festa que s’allarga tota la nit. És la recreació festiva d’un episodi del segle XVI: els seus bàndols pertanyen a aquell relat històric i no fan referència a cap col·lectiu actual.",
+    "periodo_habitual": "Dilluns posterior al segon diumenge de maig",
+    "organizacion": null,
+    "horarios_referencia": "Com a referència habitual, comença a les 15.00 h amb el toc de campanes. Comprova el programa de cada any.",
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/es-firo-soller.jpg",
+    "foto_credito": "Joan Gené · CC0",
+    "tipos_slugs": [
+      "festes-populars",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "soller"
+    ],
+    "ubicaciones_codigos": [
+      "soller-placa-estiradors",
+      "soller-can-generos",
+      "soller-platja-repic",
+      "soller-placa-constitucio"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "festa-de-l-estendard",
+    "nombre": "Festa de l’Estendard",
+    "descripcion": "El 31 de desembre, Palma recorda l’entrada de Jaume I i les seves tropes a Madina Mayurqa, el 31 de desembre de 1229, que va posar fi a segles de domini musulmà i va donar origen al Regne de Mallorca.\n\nL’acte central és l’alçament de l’Estendard Reial a la plaça de Cort, seguit d’una comitiva d’aire medieval fins a la Seu, una missa i balls tradicionals. En tornar a Cort es torna a alçar l’estendard i es recita la Colcada.",
+    "periodo_habitual": "31 de desembre",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/festa-de-l-estendard.jpg",
+    "foto_credito": "Joan Gené · CC BY-SA 4.0",
+    "tipos_slugs": [
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "palma"
+    ],
+    "ubicaciones_codigos": [
+      "palma-placa-cort",
+      "palma-seu"
+    ],
+    "ediciones": [
+      {
+        "anio": 2026,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "festa-des-vermar-binissalem",
+    "nombre": "Festa des Vermar",
+    "descripcion": "La Festa des Vermar celebra la verema i la cultura del vi a Binissalem. L’any 2026 va arribar a la seixantena edició, amb un programa que va anar del 4 al 27 de setembre: no és una sola data, sinó setmanes d’actes.\n\nEls dies més plens són els darrers. La Festa dels Trepitjadors combina fideus de vermar, música i batalla de raïm; el concurs de trepitjar raïm omple la plaça de l’Església; i el sopar a la fresca convida tot el poble a menjar al carrer. La desfilada de carrosses, la Fira del Vi, l’ofrena del most novell i el correfoc tanquen la celebració.",
+    "periodo_habitual": "Setembre (dates segons l’edició)",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/festa-des-vermar.jpg",
+    "foto_credito": "Jolasi13 · CC BY-SA 4.0",
+    "tipos_slugs": [
+      "festes-populars",
+      "gastronomia-verema"
+    ],
+    "municipios_slugs": [
+      "binissalem"
+    ],
+    "ubicaciones_codigos": [
+      "binissalem-placa-esglesia",
+      "binissalem-robines",
+      "binissalem-parc-rectoria"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "festes-del-rei-en-jaume-santa-ponca",
+    "nombre": "Festes del Rei en Jaume",
+    "descripcion": "Les Festes del Rei en Jaume, nascudes el 1995, commemoren el desembarcament a Santa Ponça i l’inici de la conquesta del regne musulmà de Mallorca, el setembre de 1229.\n\nL’acte més emblemàtic és la recreació del desembarcament i de la batalla final a la platja, amb colles de cristians i de sarraïns. L’edició de 2026 va incloure també l’acte a la Creu de Santa Ponça, la Trobada de Gegants, la Nit de Foc, un mercat medieval, la desfilada mora i focs artificials sobre la badia.\n\nÉs una commemoració històrica i festiva: les colles representen personatges del segle XIII i no fan referència a cap col·lectiu actual.",
+    "periodo_habitual": "Finals d’agost i principi de setembre (dates variables)",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/rei-en-jaume-santa-ponca.jpg",
+    "foto_credito": "Joan Gené · CC0",
+    "tipos_slugs": [
+      "festes-populars",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "calvia"
+    ],
+    "ubicaciones_codigos": [
+      "santa-ponca",
+      "santa-ponca-platja"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "fira-d-epoca-inca",
+    "nombre": "Fira d’Època d’Inca",
+    "descripcion": "La Fira d’Època és la tercera de les fires de tardor d’Inca, després de la Fira de la Terra i de la Fira de l’Esport i l’Oci, i precedeix el Dijous Bo.\n\nEl programa de 2026 preveu un mercat medieval itinerant, firaires al carrer de la Sirena i a la plaça d’Orient, cercaviles de gran format, espectacle eqüestre a la plaça de toros, exhibicions de falconeria i grups de recreació històrica a la plaça d’Espanya.",
+    "periodo_habitual": "Novembre (tercera fira de tardor, abans del Dijous Bo)",
+    "organizacion": "Ajuntament d’Inca",
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": null,
+    "foto_credito": null,
+    "tipos_slugs": [
+      "fires-mercats"
+    ],
+    "municipios_slugs": [
+      "inca"
+    ],
+    "ubicaciones_codigos": [
+      "inca-placa-espanya",
+      "inca-santa-maria",
+      "inca-claustre"
+    ],
+    "ediciones": [
+      {
+        "anio": 2026,
+        "estado": "confirmada",
+        "fecha_inicio": "2026-11-06",
+        "fecha_fin": "2026-11-08",
+        "nota_estado": "Programa de la Fira d’Època publicat per l’Ajuntament d’Inca.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "fira-del-fang",
+    "nombre": "Fira del Fang",
+    "descripcion": "La Fira del Fang és una fira de ceràmica i artesania que l’Ajuntament de Marratxí organitza a Sant Marçal, amb una carpa a la plaça de l’Església i el Museu del Fang com a espais d’exposició.\n\nL’edició de 2026 va reunir tallers de torn, de raku i per a famílies, exposicions com la del Premi Benet Mas, ball i música populars, contacontes, cercaviles i un concert de la Banda Municipal, i es va tancar amb els Dimonis des Fang.\n\nPer a Sa Festa és una cita especial: el siurell, el personatge que acompanya la nostra marca, és una de les peces més populars de la terrissa mallorquina.",
+    "periodo_habitual": "Habitualment al març",
+    "organizacion": "Ajuntament de Marratxí.",
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/fira-del-fang.jpg",
+    "foto_credito": "Chixoy · CC BY-SA 3.0",
+    "tipos_slugs": [
+      "fires-mercats"
+    ],
+    "municipios_slugs": [
+      "marratxi"
+    ],
+    "ubicaciones_codigos": [
+      "sant-marcal",
+      "marratxi-museu-fang"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "la-beata-santa-margalida",
+    "nombre": "La Beata a Santa Margalida",
+    "descripcion": "Com a referència tradicional, el primer diumenge de setembre Santa Margalida dedica el dia a la seva processó de la Beata. Al matí, els dimonis recorren els carrers per despertar el poble amb els picarols del vestit.\n\nA l’horabaixa, la Beata encapçala la processó, acompanyada de pagesos, bandes de música i carrosses amb escenes de la vida de la santa. Els dimonis ballen al seu voltant i intenten prendre les gerres que duen els pagesos per rompre-les als seus peus. La processó acaba a la plaça de l’Església amb les darreres gerres.",
+    "periodo_habitual": "Primer diumenge de setembre",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/beata-santa-margalida.jpg",
+    "foto_credito": "Maflorit · CC BY-SA 4.0",
+    "tipos_slugs": [
+      "festes-populars",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "santa-margalida"
+    ],
+    "ubicaciones_codigos": [
+      "municipi-santa-margalida"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "la-beata-valldemossa",
+    "nombre": "La Beata a Valldemossa",
+    "descripcion": "El 28 de juliol, Valldemossa homenatja santa Catalina Thomàs, la seva patrona, amb la desfilada del Carro Triomfal. La Beateta i un grup d’angelets acompanyen pels carrers els carros guarnits amb cintes de colors i flors.\n\nLa música hi posa la Banda de Música de Montuïri i els xeremiers. És un dels moments centrals de la setmana gran del poble, que coincideix amb les nits del festival Artdemossa.",
+    "periodo_habitual": "28 de juliol",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/beata-valldemossa.jpg",
+    "foto_credito": "Maziacs · CC BY-SA 3.0",
+    "tipos_slugs": [
+      "festes-populars",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "valldemossa"
+    ],
+    "ubicaciones_codigos": [
+      "municipi-valldemossa"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "la-patrona-pollenca",
+    "nombre": "La Patrona de Pollença",
+    "descripcion": "El 2 d’agost, dia de la Mare de Déu dels Àngels, és el moment central de les festes de la Patrona de Pollença. El simulacre de moros i cristians que s’hi representa des del segle XIX s’inspira en un atac corsari de 1550 i s’ha convertit en una forma festiva d’explicar aquell episodi.\n\nLa jornada comença a les cinc del matí amb l’emotiva Alborada, seguida de l’ofici solemne i del ball dels Cossiers. A l’horabaixa, la batalla comença a la plaça de l’Almoina, on el bàndol cristià, vestit de blanc, es troba amb els pirates, amb robes de molts de colors, i acaba vora l’església de Sant Jordi. La victòria es commemora amb un Tedèum.\n\nEls personatges formen part de la memòria i del relat del poble: és una recreació d’un fet del segle XVI i els seus bàndols no fan referència a cap col·lectiu actual.",
+    "periodo_habitual": "2 d’agost, amb festes des de finals de juliol",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/patrona-pollenca.jpg",
+    "foto_credito": "RafelJuan · CC BY-SA 3.0",
+    "tipos_slugs": [
+      "festes-populars",
+      "musica-ball"
+    ],
+    "municipios_slugs": [
+      "pollenca"
+    ],
+    "ubicaciones_codigos": [
+      "pollenca-placa-almoina",
+      "pollenca-parroquia",
+      "pollenca-placa-major"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "mare-de-deu-del-carme-portocolom",
+    "nombre": "Mare de Déu del Carme a Portocolom",
+    "descripcion": "El 16 de juliol és la festivitat de la Mare de Déu del Carme, patrona de la gent de mar. L’Ajuntament de Felanitx la recull com a festa de Portocolom, el nucli mariner del municipi.\n\nLa premsa local ja recollia processons marítimes a Portocolom i a altres pobles de la costa. Encara no hem verificat el programa de cap edició recent, de manera que no n’indicam ni horaris ni recorregut.",
+    "periodo_habitual": "16 de juliol",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/carme-portocolom.jpg",
+    "foto_credito": "Malopez 21 · CC BY-SA 4.0",
+    "tipos_slugs": [
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "felanitx"
+    ],
+    "ubicaciones_codigos": [
+      "portocolom"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "mercat-medieval-capdepera",
+    "nombre": "Mercat Medieval de Capdepera",
+    "descripcion": "Cada mes de maig, durant tres dies, els carrers del nucli antic de Capdepera i el castell s’omplen de parades d’artesania, oficis tradicionals, productes locals, música, dansa i recreacions històriques.\n\nL’edició de 2026 va incloure exhibicions de falconeria al castell, cercaviles des de la plaça de l’Orient, espectacles a les places del Sitjar i de la Menjua i concerts al vespre. El programa municipal vincula el mercat amb la memòria del Tractat de Capdepera de 1231.",
+    "periodo_habitual": "Tres dies de maig (dates segons l’edició)",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/mercat-medieval-capdepera.jpg",
+    "foto_credito": "Frank Vincentz · CC BY-SA 3.0",
+    "tipos_slugs": [
+      "fires-mercats"
+    ],
+    "municipios_slugs": [
+      "capdepera"
+    ],
+    "ubicaciones_codigos": [
+      "capdepera-castell",
+      "capdepera-placa-orient"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "nit-de-sant-joan-palma",
+    "nombre": "Nit de Sant Joan a Palma",
+    "descripcion": "La nit del 23 de juny, vigília de Sant Joan, Palma celebra la seva revetla amb el foc com a protagonista. En l’edició de 2026, organitzada per la Federació d’Associacions de Veïns amb la col·laboració de l’Ajuntament, es va fer al Parc de la Mar.\n\nLa nit va començar amb l’encesa del fogueró amb la Flama de la Llengua i va continuar amb un correfoc infantil, ball de bot, el correfoc gran i un concert. Aquesta fitxa recull només la celebració de Palma: cada municipi fa el seu propi programa.",
+    "periodo_habitual": "Nit del 23 de juny",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/sant-joan-palma.jpg",
+    "foto_credito": "SBauçà · CC0",
+    "tipos_slugs": [
+      "festes-populars",
+      "foguerons-dimonis"
+    ],
+    "municipios_slugs": [
+      "palma"
+    ],
+    "ubicaciones_codigos": [
+      "palma-parc-mar"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "sant-agusti-felanitx",
+    "nombre": "Sant Agustí a Felanitx",
+    "descripcion": "El 28 d’agost, Felanitx celebra Sant Agustí. Al matí, després de la missa al convent de Sant Agustí, els Cavallets tornen a sortir acompanyats de gegants, dimonis, caparrots i xeremiers.\n\nEls Cavallets també surten per la festa de la patrona de Felanitx, Santa Margalida, el 20 de juliol.",
+    "periodo_habitual": "28 d’agost",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/sant-agusti-felanitx.jpg",
+    "foto_credito": "Joan Gené · CC0",
+    "tipos_slugs": [
+      "musica-ball",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "felanitx"
+    ],
+    "ubicaciones_codigos": [
+      "felanitx-sant-agusti"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "sant-antoni-arta",
+    "nombre": "Sant Antoni a Artà",
+    "descripcion": "A Artà, Sant Antoni gira entorn de l’Obreria, un grup de tres persones que s’alternen cada any l’organització de la festa. El matí del 16 de gener, els dimonis —el símbol originari de la celebració— surten de casa de l’obrer d’aquell any amb la banda i ballen pels carrers.\n\nEn fer-se fosc van a la parròquia per a les completes, un ofici breu, i després tornen carrer avall amb la banda i la gent del poble. S’encenen els foguerons, on es canten cançons pròpies de la festa i es comparteix menjar i beure.\n\nEl matí del 17 la celebració es tanca amb la cavalcada i amb el cant tradicional de l’«argument». Té una identitat pròpia i un programa diferent del d’altres pobles que també celebren Sant Antoni.",
+    "periodo_habitual": "16 de gener i matí del 17",
+    "organizacion": "L’Obreria de Sant Antoni, formada per tres persones que s’alternen cada any.",
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/sant-antoni-arta.jpg",
+    "foto_credito": "Bartomeu Caldentey Vives · CC BY-SA 3.0",
+    "tipos_slugs": [
+      "foguerons-dimonis",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "arta"
+    ],
+    "ubicaciones_codigos": [
+      "arta-parroquia"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "sant-antoni-sa-pobla",
+    "nombre": "Sant Antoni a sa Pobla",
+    "descripcion": "Sant Antoni és el patró de sa Pobla, i la celebració s’allarga unes dues setmanes amb el punt més alt la vetlla del 16 de gener. Aquell matí s’enrama i s’aixeca l’arc a la placeta de l’Església, i l’alumnat de primària va a cercar llenya a sa Llebre per als foguerons.\n\nAl vespre surten els dimonis i sant Antoni, acompanyats de les cantadores. La comitiva, amb gegants, caparrots i la Banda de Música, arriba a l’església per a les completes, mentre s’encenen foguerons per tot el poble. Després, a la plaça Major, hi ha balls de dimonis i de caparrots, espectacle piromusical i sopar vora el foc.\n\nEl 17 de gener és el dia de la missa solemne, de l’ofrena de productes del camp i del lliurament de la Tau d’or. A migdia tornen els balls de caparrots a la plaça Major i, a l’horabaixa, la placeta de l’Església acull les beneïdes amb xeremiers, carrosses i comparses.",
+    "periodo_habitual": "16 i 17 de gener",
+    "organizacion": "La font municipal cita l’Obreria i la confraria de Sant Antoni, la Banda de Música de sa Pobla i Marjal en Festa, sense indicar una organització única.",
+    "horarios_referencia": "Com a referència habitual, l’Ajuntament situa les completes a les 20.00 h del dia 16 i els balls de caparrots a les 12.30 h del dia 17, a la plaça Major. Comprova el programa de cada any.",
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/sant-antoni-sa-pobla.jpg",
+    "foto_credito": "Morfheos · CC BY-SA 2.0",
+    "tipos_slugs": [
+      "foguerons-dimonis",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "sa-pobla"
+    ],
+    "ubicaciones_codigos": [
+      "sa-pobla-placa-major"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "sant-bartomeu-montuiri",
+    "nombre": "Sant Bartomeu a Montuïri",
+    "descripcion": "El 24 d’agost és el dia de Sant Bartomeu, i els cossiers en són la imatge més reconeixible a Montuïri. La primera referència documental és de 1750, quan varen sortir per la festa solemne que va seguir a la reforma de l’església. L’any 2025 se’n varen recordar els 275 anys.\n\nEl ball i el vestit s’han mantingut fidels a la tradició, tot i que han canviat amb el temps, i el dimoni encalça la gent durant la processó. Aquesta acaba a l’església, on els cossiers interpreten una peça que només es balla per Sant Bartomeu.",
+    "periodo_habitual": "Agost, amb el 24 com a dia central",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/sant-bartomeu-montuiri.jpg",
+    "foto_credito": "GMA · CC BY-SA 3.0",
+    "tipos_slugs": [
+      "musica-ball",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "montuiri"
+    ],
+    "ubicaciones_codigos": [
+      "montuiri-esglesia"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "sant-joan-calvia",
+    "nombre": "Sant Joan a Calvià",
+    "descripcion": "Sant Joan Baptista és el patró del municipi de Calvià, i el 24 de juny hi és festiu. A Calvià Vila la jornada inclou una missa, actuacions de ball mallorquí i l’homenatge a la gent gran, que se celebra des dels anys cinquanta.\n\nLes persones de 75 anys o més són convidades a un got de gelat d’ametlla amb ensaïmada.",
+    "periodo_habitual": "24 de juny",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/sant-joan-calvia.jpg",
+    "foto_credito": "Rafael Ortega Díaz · CC BY-SA 3.0",
+    "tipos_slugs": [
+      "festes-populars",
+      "tradicions"
+    ],
+    "municipios_slugs": [
+      "calvia"
+    ],
+    "ubicaciones_codigos": [
+      "municipi-calvia"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "sant-pere-colonia-de-sant-pere",
+    "nombre": "Sant Pere a la Colònia",
+    "descripcion": "A finals de juny, la Colònia de Sant Pere, el nucli costaner d’Artà, celebra les festes tradicionals del seu patró.\n\nDe moment només hem pogut verificar el període i el caràcter de la festa. Quan trobem un programa publicat, n’hi afegirem els actes, sense suposar que coincideixin amb els d’altres anys.",
+    "periodo_habitual": "Finals de juny",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/sant-pere-colonia.jpg",
+    "foto_credito": "Olaf Tausch · CC BY-SA 3.0",
+    "tipos_slugs": [
+      "festes-populars"
+    ],
+    "municipios_slugs": [
+      "arta"
+    ],
+    "ubicaciones_codigos": [
+      "colonia-de-sant-pere"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "sant-sebastia-palma",
+    "nombre": "Sant Sebastià",
+    "descripcion": "Sant Sebastià, patró de Palma, se celebra el 20 de gener, i els dies del voltant també són de festa. La nit més assenyalada és la vigília, la revetla del 19: el veïnat es reuneix a les places i encén foguerons per fer-hi torrades.\n\nLa programació sol incloure concerts, gegants, xeremiers i correfoc, i també el Drac de na Coca, una figura que recorda un cocodril del segle XVII mort, segons la tradició, pel capità Bartomeu Coch. El Sant Sebastià Petit proposa tallers, màgia, circ i música per als infants.",
+    "periodo_habitual": "Revetla del 19 de gener i festa del 20",
+    "organizacion": null,
+    "horarios_referencia": null,
+    "precio": null,
+    "fecha_revision": "2026-11-04",
+    "foto_url": "/fotos/sant-sebastia-palma.jpg",
+    "foto_credito": "Joan Gené · CC BY-SA 4.0",
+    "tipos_slugs": [
+      "festes-populars",
+      "foguerons-dimonis"
+    ],
+    "municipios_slugs": [
+      "palma"
+    ],
+    "ubicaciones_codigos": [
+      "municipi-palma"
+    ],
+    "ediciones": [
+      {
+        "anio": 2027,
+        "estado": "pendiente",
+        "fecha_inicio": null,
+        "fecha_fin": null,
+        "nota_estado": "A data de revisió encara no hi ha dates ni programa publicats per a aquesta edició.",
+        "fecha_comprobacion": "2026-11-04"
+      }
+    ]
+  }
+]

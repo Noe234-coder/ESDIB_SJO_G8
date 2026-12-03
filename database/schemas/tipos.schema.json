@@ -1,0 +1,35 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Colección tipos (Sa Festa)",
+    "required": [
+      "slug",
+      "nombre",
+      "descripcion"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "slug": {
+        "bsonType": "string",
+        "pattern": "^[a-z0-9-]+$",
+        "maxLength": 80,
+        "description": "Identificador URL único de la categoría."
+      },
+      "nombre": {
+        "bsonType": "string",
+        "minLength": 1,
+        "maxLength": 100,
+        "description": "Nombre visible de la categoría de fiesta."
+      },
+      "descripcion": {
+        "bsonType": "string",
+        "minLength": 1,
+        "maxLength": 250,
+        "description": "Descripción breve del tipo de celebración."
+      }
+    }
+  }
+}

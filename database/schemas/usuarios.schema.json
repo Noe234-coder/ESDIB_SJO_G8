@@ -1,0 +1,41 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Colección usuarios con fiestas guardadas (Sa Festa)",
+    "required": [
+      "email",
+      "contrasena_hash",
+      "fiestas_guardadas"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "email": {
+        "bsonType": "string",
+        "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+        "maxLength": 150
+      },
+      "nombre": {
+        "bsonType": [
+          "string",
+          "null"
+        ],
+        "maxLength": 100
+      },
+      "contrasena_hash": {
+        "bsonType": "string",
+        "minLength": 20,
+        "maxLength": 255
+      },
+      "fiestas_guardadas": {
+        "bsonType": "array",
+        "uniqueItems": true,
+        "items": {
+          "bsonType": "string"
+        }
+      }
+    }
+  }
+}

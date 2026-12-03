@@ -1,0 +1,576 @@
+[
+  {
+    "slug": "arta",
+    "nombre": "Artà",
+    "ubicaciones": [
+      {
+        "codigo": "arta-parroquia",
+        "nombre": "Parròquia de la Transfiguració del Senyor, Artà",
+        "latitud": 39.69545,
+        "longitud": 3.35263,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.35263,
+            39.69545
+          ]
+        }
+      },
+      {
+        "codigo": "colonia-de-sant-pere",
+        "nombre": "Colònia de Sant Pere (Artà)",
+        "latitud": 39.73801,
+        "longitud": 3.28004,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.28004,
+            39.73801
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "binissalem",
+    "nombre": "Binissalem",
+    "ubicaciones": [
+      {
+        "codigo": "binissalem-parc-rectoria",
+        "nombre": "Parc de la Rectoria, Binissalem",
+        "latitud": 39.68962,
+        "longitud": 2.84245,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.84245,
+            39.68962
+          ]
+        }
+      },
+      {
+        "codigo": "binissalem-placa-esglesia",
+        "nombre": "Plaça de l’Església, Binissalem",
+        "latitud": 39.68841,
+        "longitud": 2.84199,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.84199,
+            39.68841
+          ]
+        }
+      },
+      {
+        "codigo": "binissalem-robines",
+        "nombre": "Església de Santa Maria de Robines, Binissalem",
+        "latitud": 39.68904,
+        "longitud": 2.84202,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.84202,
+            39.68904
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "calvia",
+    "nombre": "Calvià",
+    "ubicaciones": [
+      {
+        "codigo": "municipi-calvia",
+        "nombre": "Calvià",
+        "latitud": 39.5658,
+        "longitud": 2.50675,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.50675,
+            39.5658
+          ]
+        }
+      },
+      {
+        "codigo": "santa-ponca",
+        "nombre": "Santa Ponça (Calvià)",
+        "latitud": 39.51482,
+        "longitud": 2.48196,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.48196,
+            39.51482
+          ]
+        }
+      },
+      {
+        "codigo": "santa-ponca-platja",
+        "nombre": "Platja de Santa Ponça",
+        "latitud": 39.51621,
+        "longitud": 2.48009,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.48009,
+            39.51621
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "capdepera",
+    "nombre": "Capdepera",
+    "ubicaciones": [
+      {
+        "codigo": "capdepera-castell",
+        "nombre": "Castell de Capdepera",
+        "latitud": 39.70448,
+        "longitud": 3.43306,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.43306,
+            39.70448
+          ]
+        }
+      },
+      {
+        "codigo": "capdepera-placa-orient",
+        "nombre": "Plaça de l’Orient, Capdepera",
+        "latitud": 39.70229,
+        "longitud": 3.43388,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.43388,
+            39.70229
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "felanitx",
+    "nombre": "Felanitx",
+    "ubicaciones": [
+      {
+        "codigo": "felanitx-sant-agusti",
+        "nombre": "Convent de Sant Agustí, Felanitx",
+        "latitud": 39.47242,
+        "longitud": 3.14688,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.14688,
+            39.47242
+          ]
+        }
+      },
+      {
+        "codigo": "portocolom",
+        "nombre": "Portocolom (Felanitx)",
+        "latitud": 39.42609,
+        "longitud": 3.26473,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.26473,
+            39.42609
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "inca",
+    "nombre": "Inca",
+    "ubicaciones": [
+      {
+        "codigo": "inca-claustre",
+        "nombre": "Claustre de Sant Domingo, Inca",
+        "latitud": 39.72115,
+        "longitud": 2.90685,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.90685,
+            39.72115
+          ]
+        }
+      },
+      {
+        "codigo": "inca-placa-espanya",
+        "nombre": "Plaça d’Espanya, Inca",
+        "latitud": 39.72119,
+        "longitud": 2.90969,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.90969,
+            39.72119
+          ]
+        }
+      },
+      {
+        "codigo": "inca-santa-maria",
+        "nombre": "Plaça de Santa Maria la Major, Inca",
+        "latitud": 39.72126,
+        "longitud": 2.91165,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.91165,
+            39.72126
+          ]
+        }
+      },
+      {
+        "codigo": "municipi-inca",
+        "nombre": "Inca",
+        "latitud": 39.72114,
+        "longitud": 2.91115,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.91115,
+            39.72114
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "marratxi",
+    "nombre": "Marratxí",
+    "ubicaciones": [
+      {
+        "codigo": "marratxi-museu-fang",
+        "nombre": "Museu del Fang, Marratxí",
+        "latitud": 39.62124,
+        "longitud": 2.74681,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.74681,
+            39.62124
+          ]
+        }
+      },
+      {
+        "codigo": "sant-marcal",
+        "nombre": "Sant Marçal (Marratxí)",
+        "latitud": 39.62041,
+        "longitud": 2.73725,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.73725,
+            39.62041
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "montuiri",
+    "nombre": "Montuïri",
+    "ubicaciones": [
+      {
+        "codigo": "montuiri-esglesia",
+        "nombre": "Església de Sant Bartomeu, Montuïri",
+        "latitud": 39.56756,
+        "longitud": 2.98172,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.98172,
+            39.56756
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "palma",
+    "nombre": "Palma",
+    "ubicaciones": [
+      {
+        "codigo": "municipi-palma",
+        "nombre": "Palma",
+        "latitud": 39.56958,
+        "longitud": 2.65007,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.65007,
+            39.56958
+          ]
+        }
+      },
+      {
+        "codigo": "palma-parc-mar",
+        "nombre": "Parc de la Mar, Palma",
+        "latitud": 39.56585,
+        "longitud": 2.64849,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.64849,
+            39.56585
+          ]
+        }
+      },
+      {
+        "codigo": "palma-placa-cort",
+        "nombre": "Plaça de Cort, Palma",
+        "latitud": 39.56961,
+        "longitud": 2.65006,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.65006,
+            39.56961
+          ]
+        }
+      },
+      {
+        "codigo": "palma-sa-feixina",
+        "nombre": "Parc de sa Feixina, Palma",
+        "latitud": 39.5706,
+        "longitud": 2.64025,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.64025,
+            39.5706
+          ]
+        }
+      },
+      {
+        "codigo": "palma-seu",
+        "nombre": "La Seu, catedral de Mallorca",
+        "latitud": 39.56747,
+        "longitud": 2.64817,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.64817,
+            39.56747
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "pollenca",
+    "nombre": "Pollença",
+    "ubicaciones": [
+      {
+        "codigo": "pollenca-calvari",
+        "nombre": "El Calvari, Pollença",
+        "latitud": 39.88021,
+        "longitud": 3.01208,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.01208,
+            39.88021
+          ]
+        }
+      },
+      {
+        "codigo": "pollenca-parroquia",
+        "nombre": "Parròquia de la Mare de Déu dels Àngels, Pollença",
+        "latitud": 39.87733,
+        "longitud": 3.01584,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.01584,
+            39.87733
+          ]
+        }
+      },
+      {
+        "codigo": "pollenca-placa-almoina",
+        "nombre": "Plaça de l’Almoina, Pollença",
+        "latitud": 39.87794,
+        "longitud": 3.01587,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.01587,
+            39.87794
+          ]
+        }
+      },
+      {
+        "codigo": "pollenca-placa-major",
+        "nombre": "Plaça Major de Pollença",
+        "latitud": 39.87692,
+        "longitud": 3.01651,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.01651,
+            39.87692
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "sa-pobla",
+    "nombre": "sa Pobla",
+    "ubicaciones": [
+      {
+        "codigo": "sa-pobla-placa-major",
+        "nombre": "Plaça Major de sa Pobla",
+        "latitud": 39.76951,
+        "longitud": 3.02425,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.02425,
+            39.76951
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "santa-margalida",
+    "nombre": "Santa Margalida",
+    "ubicaciones": [
+      {
+        "codigo": "municipi-santa-margalida",
+        "nombre": "Santa Margalida",
+        "latitud": 39.70337,
+        "longitud": 3.10266,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            3.10266,
+            39.70337
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "soller",
+    "nombre": "Sóller",
+    "ubicaciones": [
+      {
+        "codigo": "soller-can-generos",
+        "nombre": "Platja de Can Generós, Port de Sóller",
+        "latitud": 39.7956,
+        "longitud": 2.69664,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.69664,
+            39.7956
+          ]
+        }
+      },
+      {
+        "codigo": "soller-placa-constitucio",
+        "nombre": "Plaça de la Constitució, Sóller",
+        "latitud": 39.76642,
+        "longitud": 2.71515,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.71515,
+            39.76642
+          ]
+        }
+      },
+      {
+        "codigo": "soller-placa-estiradors",
+        "nombre": "Plaça dels Estiradors, Sóller",
+        "latitud": 39.76566,
+        "longitud": 2.71881,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.71881,
+            39.76566
+          ]
+        }
+      },
+      {
+        "codigo": "soller-platja-repic",
+        "nombre": "Platja d’en Repic, Port de Sóller",
+        "latitud": 39.79162,
+        "longitud": 2.69054,
+        "precision": "lugar_concreto",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.69054,
+            39.79162
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "valldemossa",
+    "nombre": "Valldemossa",
+    "ubicaciones": [
+      {
+        "codigo": "municipi-valldemossa",
+        "nombre": "Valldemossa",
+        "latitud": 39.71085,
+        "longitud": 2.62303,
+        "precision": "aproximada_municipio",
+        "geo": {
+          "type": "Point",
+          "coordinates": [
+            2.62303,
+            39.71085
+          ]
+        }
+      }
+    ]
+  }
+]

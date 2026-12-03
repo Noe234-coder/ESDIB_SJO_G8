@@ -1,0 +1,103 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Colección municipios con ubicaciones embebidas (Sa Festa)",
+    "required": [
+      "slug",
+      "nombre",
+      "ubicaciones"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "slug": {
+        "bsonType": "string",
+        "pattern": "^[a-z0-9-]+$",
+        "maxLength": 80
+      },
+      "nombre": {
+        "bsonType": "string",
+        "minLength": 1,
+        "maxLength": 100
+      },
+      "ubicaciones": {
+        "bsonType": "array",
+        "minItems": 1,
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "codigo",
+            "nombre",
+            "latitud",
+            "longitud",
+            "precision",
+            "geo"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "codigo": {
+              "bsonType": "string",
+              "pattern": "^[a-z0-9-]+$",
+              "maxLength": 120
+            },
+            "nombre": {
+              "bsonType": "string",
+              "minLength": 1,
+              "maxLength": 150
+            },
+            "latitud": {
+              "bsonType": [
+                "double",
+                "int"
+              ],
+              "minimum": -90.0,
+              "maximum": 90.0
+            },
+            "longitud": {
+              "bsonType": [
+                "double",
+                "int"
+              ],
+              "minimum": -180.0,
+              "maximum": 180.0
+            },
+            "precision": {
+              "enum": [
+                "lugar_concreto",
+                "aproximada_municipio"
+              ]
+            },
+            "geo": {
+              "bsonType": "object",
+              "required": [
+                "type",
+                "coordinates"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "enum": [
+                    "Point"
+                  ]
+                },
+                "coordinates": {
+                  "bsonType": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "bsonType": [
+                      "double",
+                      "int"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

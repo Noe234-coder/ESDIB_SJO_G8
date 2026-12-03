@@ -1,0 +1,155 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Colección fiestas con ediciones embebidas (Sa Festa)",
+    "required": [
+      "slug",
+      "nombre",
+      "descripcion",
+      "periodo_habitual",
+      "fecha_revision",
+      "tipos_slugs",
+      "municipios_slugs",
+      "ubicaciones_codigos",
+      "ediciones"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "_id": {
+        "bsonType": "objectId"
+      },
+      "slug": {
+        "bsonType": "string",
+        "pattern": "^[a-z0-9-]+$",
+        "maxLength": 120
+      },
+      "nombre": {
+        "bsonType": "string",
+        "minLength": 1,
+        "maxLength": 150
+      },
+      "descripcion": {
+        "bsonType": "string",
+        "minLength": 1,
+        "maxLength": 4000
+      },
+      "periodo_habitual": {
+        "bsonType": "string",
+        "minLength": 1,
+        "maxLength": 120
+      },
+      "organizacion": {
+        "bsonType": [
+          "string",
+          "null"
+        ],
+        "maxLength": 250
+      },
+      "horarios_referencia": {
+        "bsonType": [
+          "string",
+          "null"
+        ],
+        "maxLength": 500
+      },
+      "precio": {
+        "bsonType": [
+          "string",
+          "null"
+        ],
+        "maxLength": 120
+      },
+      "fecha_revision": {
+        "bsonType": "date"
+      },
+      "foto_url": {
+        "bsonType": [
+          "string",
+          "null"
+        ],
+        "maxLength": 255
+      },
+      "foto_credito": {
+        "bsonType": [
+          "string",
+          "null"
+        ],
+        "maxLength": 200
+      },
+      "tipos_slugs": {
+        "bsonType": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "bsonType": "string"
+        }
+      },
+      "municipios_slugs": {
+        "bsonType": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "bsonType": "string"
+        }
+      },
+      "ubicaciones_codigos": {
+        "bsonType": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "bsonType": "string"
+        }
+      },
+      "ediciones": {
+        "bsonType": "array",
+        "minItems": 1,
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "anio",
+            "estado",
+            "fecha_comprobacion"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "anio": {
+              "bsonType": "int",
+              "minimum": 2000,
+              "maximum": 2100
+            },
+            "estado": {
+              "enum": [
+                "confirmada",
+                "pendiente",
+                "cancelada",
+                "aplazada"
+              ]
+            },
+            "fecha_inicio": {
+              "bsonType": [
+                "date",
+                "null"
+              ]
+            },
+            "fecha_fin": {
+              "bsonType": [
+                "date",
+                "null"
+              ]
+            },
+            "nota_estado": {
+              "bsonType": [
+                "string",
+                "null"
+              ],
+              "maxLength": 300
+            },
+            "fecha_comprobacion": {
+              "bsonType": "date"
+            }
+          }
+        }
+      }
+    }
+  }
+}

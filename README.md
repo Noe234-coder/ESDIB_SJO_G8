@@ -11,6 +11,7 @@ Sitio web responsive dedicado a reunir y difundir las **festes, fires i tradicio
 | **Tablero Kanban (GitHub Projects)** | [Sa Festa — Kanban ESDIB-SJO (G8)](https://github.com/users/saon3r/projects/1) |
 | **Gestión de tareas (Issues / Sprints)** | [Issues del repositorio](https://github.com/Noe234-coder/ESDIB_SJO_G8/issues) · [Milestones](https://github.com/Noe234-coder/ESDIB_SJO_G8/milestones) |
 | **Diseño de Base de Datos (GBD)** | [docs/base-de-datos/Diseno_BD_SaFesta_GBD_SJO.docx](docs/base-de-datos/Diseno_BD_SaFesta_GBD_SJO.docx) |
+| **Implementación MongoDB (esquemas + seed)** | [database/README.md](database/README.md) |
 
 ---
 
@@ -23,7 +24,8 @@ ESDIB_SJO_G8/
 │       ├── Diseno_BD_SaFesta_GBD_SJO.docx   # Plantilla GBD completa (E-R, Relacional, 3FN, Físico)
 │       ├── README.md                        # Resumen del modelo y transición a MongoDB
 │       └── diagramas/                       # Diagramas E-R y Físico en alta resolución
-├── backend/                                 # API REST y conexión a MongoDB (Sprint 4–5)
+├── database/                                # Esquemas $jsonSchema, índices, datos reales (23 fiestas) y seed MongoDB
+├── backend/                                 # API REST y conexión a MongoDB (Sprint 5)
 ├── frontend/                                # Páginas dinámicas (maestra-detalle) y estáticas
 └── README.md
 ```

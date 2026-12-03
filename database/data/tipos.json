@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "festes-populars",
+    "nombre": "Festes populars",
+    "descripcion": "Celebracions de poble, patrons i recreacions històriques."
+  },
+  {
+    "slug": "foguerons-dimonis",
+    "nombre": "Foguerons i dimonis",
+    "descripcion": "Foc, correfocs, torrades i dimonis pels carrers."
+  },
+  {
+    "slug": "fires-mercats",
+    "nombre": "Fires i mercats",
+    "descripcion": "Fires de tardor, ceràmica, artesania i mercats d’època."
+  },
+  {
+    "slug": "musica-ball",
+    "nombre": "Música i ball tradicional",
+    "descripcion": "Cossiers, cavallets, xeremiers i cants transmesos de generació en generació."
+  },
+  {
+    "slug": "gastronomia-verema",
+    "nombre": "Gastronomia i verema",
+    "descripcion": "El vi, la terra i les taules compartides al carrer."
+  },
+  {
+    "slug": "tradicions",
+    "nombre": "Tradicions religioses i culturals",
+    "descripcion": "Ritus, processons i commemoracions amb segles d’història."
+  }
+]
