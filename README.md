@@ -8,7 +8,7 @@ Sitio web responsive dedicado a reunir y difundir las **festes, fires i tradicio
 | :--- | :--- |
 | **Diseño en Figma (ESDIB)** | [Sa Festa en Figma](https://www.figma.com/design/d78vhSCcbeFFjiSyUTlmZp/Sa-Festa--Copia-?node-id=1-3&t=V2o35FK0axWGWYRw-1) |
 | **Prototipo visual de referencia** | [sa-festa.vercel.app](https://sa-festa.vercel.app/) |
-| **Tablero Kanban (GitHub Projects)** | [Sa Festa — Kanban ESDIB-SJO (G8)](https://github.com/users/saon3r/projects/1) |
+| **Tablero Kanban (GitHub Projects)** | [Sa Festa — Kanban oficial del repo](https://github.com/users/Noe234-coder/projects/3) |
 | **Gestión de tareas (Issues / Sprints)** | [Issues del repositorio](https://github.com/Noe234-coder/ESDIB_SJO_G8/issues) · [Milestones](https://github.com/Noe234-coder/ESDIB_SJO_G8/milestones) |
 | **Diseño de Base de Datos (GBD)** | [docs/base-de-datos/Diseno_BD_SaFesta_GBD_SJO.docx](docs/base-de-datos/Diseno_BD_SaFesta_GBD_SJO.docx) |
 | **Implementación MongoDB (esquemas + seed)** | [database/README.md](database/README.md) |
