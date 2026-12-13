@@ -1,0 +1,20 @@
+{
+  "name": "sa-festa-esdib-sjo-g8",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sa Festa · Festes i tradicions de Mallorca — Web dinámica (Node.js + Express + MongoDB) · Grupo 8 ESDIB-SJO",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "seed": "node database/seed.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0"
+  }
+}

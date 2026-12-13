@@ -12,6 +12,8 @@ Sitio web responsive dedicado a reunir y difundir las **festes, fires i tradicio
 | **Gestión de tareas (Issues / Sprints)** | [Issues del repositorio](https://github.com/Noe234-coder/ESDIB_SJO_G8/issues) · [Milestones](https://github.com/Noe234-coder/ESDIB_SJO_G8/milestones) |
 | **Diseño de Base de Datos (GBD)** | [docs/base-de-datos/Diseno_BD_SaFesta_GBD_SJO.docx](docs/base-de-datos/Diseno_BD_SaFesta_GBD_SJO.docx) |
 | **Implementación MongoDB (esquemas + seed)** | [database/README.md](database/README.md) |
+| **Despliegue gratuito en Azure (0 €)** | [docs/despliegue-azure.md](docs/despliegue-azure.md) |
+| **Borrador Acta + Guion Encuentro 2 (16 dic)** | [docs/encuentro-2-acta-borrador.md](docs/encuentro-2-acta-borrador.md) |
 
 ---
 
