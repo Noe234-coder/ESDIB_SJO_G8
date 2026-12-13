@@ -47,7 +47,7 @@ dbSaFesta.fiestas.createIndex({ slug: 1 }, { unique: true, name: "uq_fiestas_slu
 dbSaFesta.fiestas.createIndex({ tipos_slugs: 1 }, { name: "idx_fiestas_tipos" });
 dbSaFesta.fiestas.createIndex({ municipios_slugs: 1 }, { name: "idx_fiestas_municipios" });
 dbSaFesta.fiestas.createIndex({ ubicaciones_codigos: 1 }, { name: "idx_fiestas_ubicaciones" });
-dbSaFesta.fiestas.createIndex({ "ediciones.estado": 1, "ediciones.fecha_inicio": 1 }, { name: "idx_fiestas_ediciones_calendario" });
+dbSaFesta.fiestas.createIndex({ estado: 1, fecha_inicio: 1 }, { name: "idx_fiestas_calendario" });
 dbSaFesta.fiestas.createIndex(
   { nombre: "text", descripcion: "text", periodo_habitual: "text" },
   { default_language: "spanish", name: "idx_fiestas_busqueda_texto" }
@@ -67,14 +67,9 @@ for (const doc of readJson("data/municipios.json")) {
 
 for (const raw of readJson("data/fiestas.json")) {
   const doc = Object.assign({}, raw, {
+    fecha_inicio: toDate(raw.fecha_inicio),
+    fecha_fin: toDate(raw.fecha_fin),
     fecha_revision: toDate(raw.fecha_revision),
-    ediciones: raw.ediciones.map((ed) =>
-      Object.assign({}, ed, {
-        fecha_inicio: toDate(ed.fecha_inicio),
-        fecha_fin: toDate(ed.fecha_fin),
-        fecha_comprobacion: toDate(ed.fecha_comprobacion),
-      })
-    ),
   });
   dbSaFesta.fiestas.replaceOne({ slug: doc.slug }, doc, { upsert: true });
 }

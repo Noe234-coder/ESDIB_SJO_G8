@@ -34,7 +34,7 @@ ESDIB_SJO_G8/
 
 ## Base de datos (Resumen)
 
-El diseño conceptual, lógico (3FN) y físico se ha validado con la plantilla de **Gestión de Bases de Datos (SJO)** sobre **6 entidades principales** (`Fiestas`, `Tipos`, `Municipios`, `Ubicaciones`, `Ediciones`, `Usuarios`), paso previo a su implementación documental en **MongoDB** (4 colecciones: `fiestas`, `tipos`, `municipios` y `usuarios`).
+El diseño conceptual, lógico (3FN) y físico se ha validado con la plantilla de **Gestión de Bases de Datos (SJO)** sobre **5 entidades principales** (`Fiestas`, `Tipos`, `Municipios`, `Ubicaciones`, `Usuarios` — integrando estado y fechas directamente en `Fiestas`), paso previo a su implementación documental en **MongoDB** (4 colecciones: `fiestas`, `tipos`, `municipios` y `usuarios`).
 
 ### Modelo Entidad-Relación (E-R)
 ![Modelo Entidad-Relación de Sa Festa](docs/base-de-datos/diagramas/01_modelo_er_completo.png)

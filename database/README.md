@@ -6,12 +6,11 @@ Implementación en **MongoDB** del diseño conceptual, lógico y físico validad
 
 ## 1. Paso del Modelo Relacional (GBD · 3FN) a MongoDB
 
-En GBD normalizamos el diseño en **6 entidades → 9 tablas (3FN)**. Al trasladarlo a un motor documental como **MongoDB**, optimizamos las consultas de la web agrupando en **4 colecciones**:
+En GBD normalizamos el diseño en **5 entidades → 8 tablas (3FN)** (integrando `estado`, `fecha_inicio` y `fecha_fin` directamente en `Fiestas`, sin entidad `Ediciones` separada). Al trasladarlo a **MongoDB**, optimizamos las consultas de la web agrupando en **4 colecciones**:
 
 | Entidad / Tabla GBD | Destino en MongoDB | Estrategia aplicada |
 | :--- | :--- | :--- |
-| `Fiestas` | Colección **`fiestas`** | Documento principal de la vista maestra (`/festes`) y detalle (`/festes/[slug]`). |
-| `Ediciones` (`1:N` con `Fiestas`) | Array **`fiestas.ediciones`** | **Embebido**: cada edición pertenece solo a una fiesta y siempre se muestra junto a su ficha. |
+| `Fiestas` | Colección **`fiestas`** | Documento principal de la vista maestra (`/festes`) y detalle (`/festes/[slug]`), incluyendo `estado`, `fecha_inicio` y `fecha_fin`. |
 | `Tipos` + `Fiestas_tipos` (`M:N`) | Colección **`tipos`** + array **`fiestas.tipos_slugs`** | **Referenciado por `slug`**: evita duplicar descripciones de categorías y permite filtrar con índice *multikey*. |
 | `Municipios` + `Ubicaciones` (`1:N`) | Colección **`municipios`** con array **`municipios.ubicaciones`** | **Embebido + GeoJSON**: las ubicaciones dependen de su municipio y añaden campo `geo` (`Point`) con índice `2dsphere` para `/mapa`. |
 | `Fiestas_ubicaciones` (`M:N`) | Arrays **`fiestas.municipios_slugs`** y **`fiestas.ubicaciones_codigos`** | **Referenciado**: permite filtrar fiestas por municipio o pintar varios puntos en el mapa (p. ej. *Es Firó*). |
@@ -31,7 +30,7 @@ database/
 ├── data/                        # Dataset real extraído de Sa Festa
 │   ├── tipos.json               # 6 tipos de fiesta
 │   ├── municipios.json          # 14 municipios de Mallorca + 35 ubicaciones con coordenadas GeoJSON
-│   ├── fiestas.json             # 23 fiestas reales completas con ediciones y créditos verificados
+│   ├── fiestas.json             # 23 fiestas reales completas con fechas, estado y créditos verificados
 │   └── usuarios.json            # 2 usuarios de demostración con contraseñas hasheadas
 ├── init/
 │   └── 01_init_safesta.js       # Script mongosh ejecutado automáticamente por Docker
@@ -52,7 +51,7 @@ database/
 | `municipios` | `ubicaciones.geo` | `2dsphere` | Consultas geoespaciales («Veure festes a prop») y `/mapa` |
 | `fiestas` | `slug` | `unique` | Ruta única `/festes/[slug]` |
 | `fiestas` | `tipos_slugs`, `municipios_slugs`, `ubicaciones_codigos` | *multikey* | Filtros rápidos en `/festes` y `/mapa` |
-| `fiestas` | `ediciones.estado`, `ediciones.fecha_inicio` | compuesto | Agenda mensual/diaria de `/calendari` |
+| `fiestas` | `estado`, `fecha_inicio` | compuesto | Agenda mensual/diaria de `/calendari` |
 | `fiestas` | `nombre`, `descripcion`, `periodo_habitual` | `text` | Buscador principal «Cerca una festa o un poble» |
 | `usuarios` | `email` | `unique` | Login y registro sin correos duplicados |
 | `usuarios` | `fiestas_guardadas` | *multikey* | Consulta rápida de fiestas guardadas por usuario |
@@ -102,10 +101,10 @@ db.fiestas.find(
   { nombre: 1, slug: 1, score: { $meta: "textScore" } }
 ).sort({ score: { $meta: "textScore" } });
 
-// 3. Ediciones confirmadas (para /calendari)
+// 3. Fiestas con fecha confirmada (para /calendari)
 db.fiestas.find(
-  { "ediciones.estado": "confirmada" },
-  { nombre: 1, "ediciones.$": 1, _id: 0 }
+  { estado: "confirmada" },
+  { nombre: 1, fecha_inicio: 1, fecha_fin: 1, _id: 0 }
 );
 
 // 4. Fiestas guardadas por un usuario con $lookup

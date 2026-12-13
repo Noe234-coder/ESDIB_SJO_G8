@@ -67,7 +67,7 @@ async function main() {
       { key: { tipos_slugs: 1 }, name: "idx_fiestas_tipos" },
       { key: { municipios_slugs: 1 }, name: "idx_fiestas_municipios" },
       { key: { ubicaciones_codigos: 1 }, name: "idx_fiestas_ubicaciones" },
-      { key: { "ediciones.estado": 1, "ediciones.fecha_inicio": 1 }, name: "idx_fiestas_ediciones_calendario" },
+      { key: { estado: 1, fecha_inicio: 1 }, name: "idx_fiestas_calendario" },
       {
         key: { nombre: "text", descripcion: "text", periodo_habitual: "text" },
         default_language: "spanish",
@@ -96,13 +96,9 @@ async function main() {
     for (const raw of fiestasRaw) {
       const doc = {
         ...raw,
+        fecha_inicio: toDate(raw.fecha_inicio),
+        fecha_fin: toDate(raw.fecha_fin),
         fecha_revision: toDate(raw.fecha_revision),
-        ediciones: raw.ediciones.map((ed) => ({
-          ...ed,
-          fecha_inicio: toDate(ed.fecha_inicio),
-          fecha_fin: toDate(ed.fecha_fin),
-          fecha_comprobacion: toDate(ed.fecha_comprobacion),
-        })),
       };
       await db.collection("fiestas").replaceOne({ slug: doc.slug }, doc, { upsert: true });
     }

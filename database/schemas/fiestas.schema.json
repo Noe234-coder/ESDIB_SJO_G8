@@ -1,17 +1,17 @@
 {
   "$jsonSchema": {
     "bsonType": "object",
-    "title": "Colección fiestas con ediciones embebidas (Sa Festa)",
+    "title": "Colección fiestas (Sa Festa — modelo simplificado sin ediciones)",
     "required": [
       "slug",
       "nombre",
       "descripcion",
       "periodo_habitual",
+      "estado",
       "fecha_revision",
       "tipos_slugs",
       "municipios_slugs",
-      "ubicaciones_codigos",
-      "ediciones"
+      "ubicaciones_codigos"
     ],
     "additionalProperties": false,
     "properties": {
@@ -37,6 +37,26 @@
         "bsonType": "string",
         "minLength": 1,
         "maxLength": 120
+      },
+      "estado": {
+        "enum": [
+          "confirmada",
+          "pendiente",
+          "cancelada",
+          "aplazada"
+        ]
+      },
+      "fecha_inicio": {
+        "bsonType": [
+          "date",
+          "null"
+        ]
+      },
+      "fecha_fin": {
+        "bsonType": [
+          "date",
+          "null"
+        ]
       },
       "organizacion": {
         "bsonType": [
@@ -98,56 +118,6 @@
         "uniqueItems": true,
         "items": {
           "bsonType": "string"
-        }
-      },
-      "ediciones": {
-        "bsonType": "array",
-        "minItems": 1,
-        "items": {
-          "bsonType": "object",
-          "required": [
-            "anio",
-            "estado",
-            "fecha_comprobacion"
-          ],
-          "additionalProperties": false,
-          "properties": {
-            "anio": {
-              "bsonType": "int",
-              "minimum": 2000,
-              "maximum": 2100
-            },
-            "estado": {
-              "enum": [
-                "confirmada",
-                "pendiente",
-                "cancelada",
-                "aplazada"
-              ]
-            },
-            "fecha_inicio": {
-              "bsonType": [
-                "date",
-                "null"
-              ]
-            },
-            "fecha_fin": {
-              "bsonType": [
-                "date",
-                "null"
-              ]
-            },
-            "nota_estado": {
-              "bsonType": [
-                "string",
-                "null"
-              ],
-              "maxLength": 300
-            },
-            "fecha_comprobacion": {
-              "bsonType": "date"
-            }
-          }
         }
       }
     }
