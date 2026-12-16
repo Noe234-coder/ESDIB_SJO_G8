@@ -12,11 +12,11 @@
 * **Base de datos (SJO):**
   * Diseño conceptual (E-R), lógico (3FN), integridad referencial y modelo físico validado con la plantilla de GBD (`docs/base-de-datos/Diseno_BD_SaFesta_GBD_SJO.docx`), simplificado tras revisión con el tutor a **5 entidades → 8 tablas** (integrando estado y fechas en `Fiestas`, eliminando `Ediciones`).
   * Implementación en **MongoDB** (`database/`): 4 colecciones (`fiestas`, `tipos`, `municipios`, `usuarios`), validadores `$jsonSchema`, índices (`unique`, `multikey`, `text`, `2dsphere`) y carga real de **23 fiestas, 6 tipos, 14 municipios y 35 ubicaciones**.
-* **Aplicación web dinámica desplegada en Azure:**
-  * Backend Node.js + Express conectado a MongoDB con API REST (`/api/fiestas`, `/api/fiestas/:slug`, `/api/municipios`, `/api/tipos`, `/api/mapa`, `/api/health`).
-  * Página maestra dinámica (`/festes`) con buscador y filtros por municipio, tipo, estado y ordenación.
-  * Página detalle dinámica (`/festes/:slug`) con información práctica, mapa interactivo Leaflet + OpenStreetMap, enlace a Google Maps y fiestas relacionadas.
-  * Vistas de Mapa (`/mapa`), Sobre Sa Festa (`/sobre-sa-festa`) y Contacte (`/contacte`), responsive *mobile-first* con breakpoints `768px` y `1024px`.
+* **Aplicación web dinámica desplegada en Azure (`mpenasm/G8ESDIB` → `safestademo`):**
+  * Frontend público: `https://safestademo-a7bxc5gfa3gwbqfy.austriaeast-01.azurewebsites.net/index.html`
+  * Página dinámica maestra-detalle (`/Festes.html` y `/Festes.html?id=...`): listado desde MongoDB con buscador, filtro por tipo, ordenación y vista detalle con fotos desde Azure Blob Storage.
+  * Panel de administración (`/backend.html`): alta, edición, borrado y subida de fotos conectado a `/api/fiestas` (MongoDB + Azure Blob Storage).
+  * Estilos *mobile-first* de ESDIB (`Estilos.css`, `Sobre_safesta.html`, `Contacte.html`).
 * **Gestión Scrum:** repositorio GitHub organizado (`Noe234-coder/ESDIB_SJO_G8`) y tablero Kanban oficial (`Noe234-coder/projects/3`) con hitos por sprint, prioridades y responsables.
 
 ### Mejoras previstas para el Sprint 5
@@ -49,6 +49,7 @@
 
 | Issue | Tarea | Prioridad | Estado / Responsable |
 | :---: | :--- | :---: | :--- |
+| `#15` | Pulir despliegue en Azure (imágenes portada, buscador y unificación repos) | P0 | *Asignar hoy en reunión* |
 | `#5` | Cerrar reparto nominal de páginas estáticas (1 por integrante) | P0 | *Asignar hoy en reunión* |
 | `#9` | Autenticación de usuarios y botón *"Desa la festa"* en MongoDB | P1 | *Asignar equipo SJO* |
 | `#10` | Completar vista `/calendari` y pulir `/mapa` | P1 | *Asignar equipo SJO* |
@@ -62,8 +63,7 @@
 
 1. **Presentación del proyecto (45 s):** Qué es *Sa Festa* (reunir festes i tradicions dels pobles de Mallorca en un solo sitio claro e independiente) y quién forma el Grupo 8 (ESDIB + SJO).
 2. **Demo en directo en Azure (2 min):**
-   * Abrir `/festes` en escritorio y reducir ventana / modo móvil (F12) para demostrar el **responsive design mobile-first**.
-   * Filtrar por municipio (ej. *Sóller* o *sa Pobla*) o tipo (*Foguerons i dimonis*) y abrir una ficha detalle (ej. `/festes/es-firo-soller`) mostrando los datos cargados desde MongoDB + mapa interactivo + fiestas relacionadas.
-   * Enseñar `/api/health` (o `/mapa`) en 10 segundos para demostrar que corre sobre **MongoDB** y el diseño de **5 entidades → 4 colecciones**.
+   * Abrir `index.html` y `Festes.html` en escritorio y reducir ventana / modo móvil (F12) para demostrar el **responsive design mobile-first**.
+   * Probar el buscador/filtro en `Festes.html`, abrir una ficha detalle (`Festes.html?id=...`) y enseñar en 20 segundos `backend.html` creando/listando datos reales en **MongoDB + Azure Blob Storage**.
 3. **Cumplimiento de requisitos y logros por sprint (1 min):** Diseño GBD entregado y adaptado tras revisión con tutor, MongoDB con 23 fiestas reales y validadores `$jsonSchema`, CSS *mobile-first* de ESDIB integrado, tablero Kanban activo.
 4. **Retrospectiva honesta y próximos pasos (1 min 15 s):** Reconocer el arranque lento en GitHub/reparto de tareas, explicar cómo se corrigió montando el Kanban y simplificando alcance, y detallar el Sprint 5 (cuentas/favoritos, páginas estáticas por integrante y entrega del 18 de enero).
